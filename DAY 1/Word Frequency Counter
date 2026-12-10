@@ -1,0 +1,14 @@
+import string
+
+
+def word_frequency(text: str) -> dict[str, int]:
+    translator = str.maketrans("", "", string.punctuation)
+    cleaned_text = text.translate(translator).lower()
+    counts = {}
+    for word in cleaned_text.split():
+        counts[word] = counts.get(word, 0) + 1
+    return counts
+
+
+sample = "Python is great, and Python is easy to learn!"
+print(word_frequency(sample))
