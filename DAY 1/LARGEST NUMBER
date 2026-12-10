@@ -1,0 +1,9 @@
+def find_largest(nums: list[int]) -> int:
+    largest = nums[0]
+    for num in nums:
+        if num > largest:
+            largest = num
+    return largest
+
+
+print(find_largest([12, 45, 7, 89, 23]))
